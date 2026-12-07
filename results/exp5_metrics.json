@@ -1,0 +1,35 @@
+{
+  "path_max_abs_error": 4.440892098500626e-16,
+  "probabilities": [
+    0.2541270549547391,
+    0.3123659429368981,
+    0.4335070021083627
+  ],
+  "closed_form_alpha1_max_abs_error": 4.440892098500626e-16,
+  "weight_ratio_max_error": 5.3302773736223625e-15,
+  "alternative_weight_form_max_abs_error": 6.661338147750939e-16,
+  "m1_values": [
+    2.0,
+    1.0,
+    2.0
+  ],
+  "m1_nonmonotone": true,
+  "alpha1_slice_strictly_increasing": true,
+  "alpha1_slice_at_0": 1.6666666666666665,
+  "mc_alpha1_max_abs_z_vs_exact": 2.9606654387195204,
+  "alphas_not_u_shaped": [
+    1.25,
+    1.5,
+    2.0,
+    4.0,
+    8.0,
+    16.0
+  ],
+  "alphas_u_shaped": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ]
+}

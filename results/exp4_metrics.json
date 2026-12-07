@@ -1,0 +1,74 @@
+{
+  "I_A_formula_err_(2,3)": 0.0,
+  "I_B_formula_err_(2,3)": 0.0,
+  "I_A_gt_I_B_on_(2,3)": true,
+  "I_A_gt_I_B_on_(1,2)": true,
+  "V_A_lt_V_B_on_(2,3)": true,
+  "V_A_gt_V_B_on_(1,2)": true,
+  "I_3_A": 6.0,
+  "I_3_B": 6.0,
+  "lambda_min": 1.261444650680468,
+  "lambda_max": 2.74279529589989,
+  "lambda_on_[0,1]_max_abs_dev_from_2": 0.0,
+  "lambda_(1,2)_compact_at_|k|=40_min_over_t": 3.0,
+  "lambda_(2,3]_at_k0_min": 2.0,
+  "lambda_(2,3]_at_k0_max": 2.2444188139273247,
+  "shapes_(1,2)_all_U": true,
+  "shapes_(2,3)_all_inverted_U": true,
+  "shapes_t3_all_flat": true,
+  "shapes_t<=1_all_flat": true,
+  "logistic_B_min": 0.0005175983436853,
+  "logistic_max_residual": 4.884981308350689e-15,
+  "logistic_max_abs_err_A": 2.6645352591003757e-15,
+  "logistic_max_abs_err_B": 1.942890293094024e-16,
+  "logistic_|A|_max": 3.2176590356289227,
+  "smile_max_abs_asymmetry": 1.3322676295501878e-15,
+  "mc_slice_max_abs_z": 2.3423636446147813,
+  "lv_n_paths": 1000000,
+  "lv_n_steps": 3000,
+  "lv_lv_runtime_s": 105.25607872009277,
+  "lv_right_mean_I_LV": 6.000074940719976,
+  "lv_right_mean_I_LV_minus_6_ci95": [
+    -7.381768776415498e-05,
+    0.0001970077513329116
+  ],
+  "lv_right_E_(I_LV-6)^+": 0.026537254077486593,
+  "lv_right_E_(I_LV-6)^+_ci95": [
+    0.026448104813063696,
+    0.026611486374893148
+  ],
+  "lv_right_E_(I_3-6)^+_exact": 0.0,
+  "lv_right_std_I_LV": 0.0745933720431213,
+  "lv_right_min_I_LV": 5.617201009557329,
+  "lv_right_max_I_LV": 6.555895024464477,
+  "lv_left_mean_I_LV": 6.000074526901972,
+  "lv_left_mean_I_LV_minus_6_ci95": [
+    -5.739139945770688e-05,
+    0.00023126603927359213
+  ],
+  "lv_left_E_(I_LV-6)^+": 0.026450073164938744,
+  "lv_left_E_(I_LV-6)^+_ci95": [
+    0.026348148280888682,
+    0.026559759332281444
+  ],
+  "lv_left_E_(I_3-6)^+_exact": 0.0,
+  "lv_left_std_I_LV": 0.07442386872858708,
+  "lv_left_min_I_LV": 5.616350092806556,
+  "lv_left_max_I_LV": 6.555298253276653,
+  "lv_trapezoid_mean_I_LV": 6.000074733810973,
+  "lv_trapezoid_mean_I_LV_minus_6_ci95": [
+    -6.510896877554018e-05,
+    0.00022080323800199864
+  ],
+  "lv_trapezoid_E_(I_LV-6)^+": 0.02649347843180043,
+  "lv_trapezoid_E_(I_LV-6)^+_ci95": [
+    0.026387161977596545,
+    0.026596518348571407
+  ],
+  "lv_trapezoid_E_(I_3-6)^+_exact": 0.0,
+  "lv_trapezoid_std_I_LV": 0.07450812806691486,
+  "lv_trapezoid_min_I_LV": 5.616775551181942,
+  "lv_trapezoid_max_I_LV": 6.555596638870565,
+  "lv_E_exp_X_T_lv": 0.9876173177521997,
+  "peak_memory_MiB": 500.79296875
+}
