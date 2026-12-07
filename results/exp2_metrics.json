@@ -8,14 +8,14 @@
   "all_maturities_log_concave": true,
   "all_maturities_p_positive": true,
   "all_maturities_m_strictly_increasing": true,
-  "max_log_p_curvature_over_maturities": -0.07785519876772357,
+  "max_log_p_curvature_over_maturities": -0.07626167203049745,
   "min_m_increment_over_maturities": 0.00034971945353037825,
   "mc_max_abs_z_cond_mean": 3.073156989730593,
-  "mc_max_abs_z_bin_prob": 2.6126822857405876,
-  "identity16_max_abs_z": 1.2873212722100502,
-  "series_max_ks": 0.0029479575549243853,
+  "mc_max_abs_z_bin_prob": 3.2442522828433065,
+  "identity16_max_abs_z": 1.1275516288573044,
+  "series_max_ks": 0.0019059603447153517,
   "control_log_concave_all": false,
   "control_m_increasing_all": true,
   "control_termwise_argument_fails": true,
-  "peak_memory_MiB": 646.80078125
+  "peak_memory_MiB": 649.41796875
 }
