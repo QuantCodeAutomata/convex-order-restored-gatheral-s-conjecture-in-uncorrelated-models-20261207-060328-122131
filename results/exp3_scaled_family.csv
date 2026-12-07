@@ -1,0 +1,4 @@
+alpha,d_base,d_scaled,max_abs_diff_scaled_model_vs_base_alpha_slice,max_rel_diff,scaled_model_max_decrease_in_abs_k,base_alpha_slice_max_decrease_in_abs_k,scaled_model_slice_U_shaped,base_alpha_slice_U_shaped_exact
+0.5,2.222222222222222,2.2222222222222214,0.0007746869077545071,0.0027404959517998958,0.0,0.0,True,True
+2.0,2.222222222222222,2.2222222222222214,0.003226444724913957,0.0034272199852287155,0.0,0.0,True,True
+4.0,2.222222222222222,2.222222222222222,0.01215375592634782,0.005525515642972433,0.0,0.0,True,True
