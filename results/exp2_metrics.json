@@ -1,0 +1,21 @@
+{
+  "d_feller": 2.222222222222222,
+  "d_control": 0.7407407407407408,
+  "n_mc_paths": 1000000,
+  "riccati_b_max_abs_err": 1.1364242880063102e-12,
+  "riccati_integral_max_abs_err": 4.949374243778948e-13,
+  "bracket16_max_abs_err": 6.106226635438361e-16,
+  "all_maturities_log_concave": true,
+  "all_maturities_p_positive": true,
+  "all_maturities_m_strictly_increasing": true,
+  "max_log_p_curvature_over_maturities": -0.07785519876772357,
+  "min_m_increment_over_maturities": 0.00034971945353037825,
+  "mc_max_abs_z_cond_mean": 3.073156989730593,
+  "mc_max_abs_z_bin_prob": 2.6126822857405876,
+  "identity16_max_abs_z": 1.2873212722100502,
+  "series_max_ks": 0.0029479575549243853,
+  "control_log_concave_all": false,
+  "control_m_increasing_all": true,
+  "control_termwise_argument_fails": true,
+  "peak_memory_MiB": 646.80078125
+}

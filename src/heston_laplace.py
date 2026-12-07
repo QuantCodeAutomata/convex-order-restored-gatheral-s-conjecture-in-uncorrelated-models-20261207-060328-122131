@@ -104,6 +104,25 @@ def density_and_mass_density(t: float, i_grid: np.ndarray, kappa: float, xi: flo
     return p * du / (2.0 * np.pi), g * du / (2.0 * np.pi)
 
 
+def log_density_curvature(t: float, i_grid: np.ndarray, kappa: float, xi: float, v0: float, d: float,
+                          du: float = 0.1) -> tuple[np.ndarray, np.ndarray]:
+    """(p_t, (ln p_t)'') with (ln p)'' = (p p'' - p'^2)/p^2; p' and p'' come from differentiating the Fourier integral."""
+    i_grid = np.asarray(i_grid, dtype=float)
+    u = _u_grid(t, kappa, xi, v0, d, du)
+    phi = laplace_i(t, -1j * u, kappa, xi, v0, d)
+    weights = np.full(len(u), 2.0)
+    weights[0] = 1.0
+    p0, p1, p2 = (np.empty(len(i_grid)) for _ in range(3))
+    for lo in range(0, len(i_grid), CHUNK):
+        phase = np.exp(-1j * np.outer(i_grid[lo:lo + CHUNK], u)) * (weights * phi)
+        p0[lo:lo + CHUNK] = phase.real.sum(axis=1)
+        p1[lo:lo + CHUNK] = (phase * (-1j * u)).real.sum(axis=1)
+        p2[lo:lo + CHUNK] = (phase * (-u**2)).real.sum(axis=1)
+    scale = du / (2.0 * np.pi)
+    p0, p1, p2 = p0 * scale, p1 * scale, p2 * scale
+    return p0, (p0 * p2 - p1**2) / p0**2
+
+
 def conditional_mean(t: float, i_grid: np.ndarray, kappa: float, xi: float, v0: float, d: float,
                      du: float = 0.1) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     """(p_t, g_t, m_t) with m_t(i) = g_t(i)/p_t(i) = E[V_t | I_t = i] (Eq. (17))."""

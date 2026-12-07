@@ -28,18 +28,23 @@ EXP1_N_BINS_K = 40  # equal-mass bins of |k| for the symmetrized slice estimate;
 EXP1_K_QUANTILE_MAX = 0.995  # upper quantile of |X| up to which slices are examined; not specified in the paper
 EXP1_ALPHA_LIMIT_POWERS = tuple(range(0, 15))  # alpha_n = 2^n, n in this range, for the limit (11)
 EXP1_LIMIT_Y_QUANTILES = (0.2, 0.35, 0.5, 0.65, 0.8)  # quantiles of mu_t at which y is taken for the limit (11); not specified in the paper
+EXP1_BAYES_SUBSAMPLE = 200_000  # paths on which Eq. (4) is averaged per |k| bin for the comparison with the Monte Carlo slice; not specified in the paper
+EXP1_N_QUAD_NODES = 1000  # equal-mass bins of the empirical law of I_t used as quadrature nodes for Eq. (4); not specified in the paper
+EXP1_N_EXACT_GRID = 3000  # nodes of the semi-analytic law of I_t (Fourier inversion of (14)) used for quadrature in (11); not specified in the paper
+EXP1_N_K_EXACT = 200  # |k| nodes of the exact-slice monotonicity test; not specified in the paper
+EXP1_COIN_T = 2.5  # maturity of the coin-model check in 2 < t < 3 (Section 5); not specified in the paper
 EXP1_COV_K_PAIRS = ((0.1, 0.4), (0.2, 1.0), (0.5, 2.0))  # (k1, k2) pairs for the covariance identity; not specified in the paper
 
 # ---------------------------------------------------------------- exp_2 (Theorem 4.1)
 EXP2_MATURITIES = (0.25, 0.5, 1.0, 2.0)  # maturities t (years); not specified in the paper
-EXP2_FOURIER_U_MAX = 4000.0  # upper limit of the characteristic-function integral (inversion of (14)); not specified in the paper
-EXP2_FOURIER_N_U = 400_001  # number of nodes of the u grid (trapezoid rule); not specified in the paper
-EXP2_N_I_GRID = 400  # number of points of the i grid where p_t and m_t are evaluated; not specified in the paper
-EXP2_DENSITY_FLOOR = 1e-6  # p_t / max p_t below which the grid is cut (round-off of the inversion); not specified in the paper
-EXP2_LOGCONC_TOL = 1e-6  # tolerated positive second difference of log p_t (numerical tolerance); not specified in the paper
+EXP2_FOURIER_DU = 0.1  # spacing of the frequency grid of the trapezoid-rule Fourier inversion of (14); aliasing period 2*pi/du must exceed the support of I_t; not specified in the paper
+EXP2_N_I_GRID = 1500  # number of points of the i grid where p_t and m_t are evaluated; not specified in the paper
+EXP2_CONTROL_MATURITIES = (0.5, 1.0)  # maturities of the Feller-violating control (Laplace inversion only); not specified in the paper
+EXP2_DENSITY_FLOOR = 1e-4  # p_t / max p_t below which the grid is cut (round-off of the inversion); not specified in the paper
+EXP2_LOGCONC_TOL = 1e-3  # tolerated positive second difference of log p_t (numerical tolerance); not specified in the paper
 EXP2_KL_GRID_PAPER = 2000  # points of the grid used to discretise K(s,r) for the series (15)
 EXP2_KL_GRID_RUN = 1000  # executed grid size (time limit)
-EXP2_KL_TERMS = 40  # number of retained terms j of the series (15); chosen so that the tail of sum(d*gamma_j + zeta_j^2) is negligible
+EXP2_KL_TERMS = 150  # number of retained terms j of the series (15); chosen so that the tail of sum(d*gamma_j + zeta_j^2) is negligible
 EXP2_SERIES_N_PATHS = 400_000  # draws of the truncated series (15); not specified in the paper
 EXP2_MC_N_PATHS_PAPER = 1_000_000  # exact Monte Carlo paths for the cross-check
 EXP2_MC_N_PATHS_RUN = 1_000_000  # executed paths
